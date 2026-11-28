@@ -1,0 +1,22 @@
+const fs = require("fs");
+const path = require("path");
+
+const root = path.resolve(__dirname, "..");
+const outDir = path.join(root, "build");
+
+fs.rmSync(outDir, { recursive: true, force: true });
+fs.mkdirSync(outDir, { recursive: true });
+
+fs.copyFileSync(
+  path.join(root, "public", "holding.html"),
+  path.join(outDir, "index.html")
+);
+
+for (const asset of ["favicon.ico", "robots.txt"]) {
+  const src = path.join(root, "public", asset);
+  if (fs.existsSync(src)) {
+    fs.copyFileSync(src, path.join(outDir, asset));
+  }
+}
+
+console.log("Built temporary holding page into build/index.html");

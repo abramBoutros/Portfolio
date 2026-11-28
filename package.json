@@ -19,7 +19,8 @@
   },
   "scripts": {
     "start": "react-scripts start",
-    "build": "react-scripts build",
+    "build": "node scripts/build-holding.js",
+    "build:legacy": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
