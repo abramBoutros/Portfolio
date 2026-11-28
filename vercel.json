@@ -2,7 +2,18 @@
   "installCommand": "echo 'Skipping npm install for static holding page'",
   "buildCommand": "node scripts/build-holding.js",
   "outputDirectory": "build",
+  "headers": [
+    {
+      "source": "/llms.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/markdown; charset=utf-8" }
+      ]
+    }
+  ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/((?!_vercel/|robots\\.txt|sitemap\\.xml|llms\\.txt|og-image\\.png|favicon\\.ico).*)",
+      "destination": "/index.html"
+    }
   ]
 }

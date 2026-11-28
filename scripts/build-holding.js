@@ -12,11 +12,11 @@ fs.copyFileSync(
   path.join(outDir, "index.html")
 );
 
-for (const asset of ["favicon.ico", "robots.txt"]) {
+for (const asset of ["favicon.ico", "robots.txt", "sitemap.xml", "llms.txt", "og-image.png"]) {
   const src = path.join(root, "public", asset);
   if (fs.existsSync(src)) {
     fs.copyFileSync(src, path.join(outDir, asset));
   }
 }
 
-console.log("Built temporary holding page into build/index.html");
+console.log("Built temporary holding page + SEO assets into build/");
