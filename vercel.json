@@ -1,4 +1,7 @@
 {
+  "installCommand": "echo 'Skipping npm install for static holding page'",
+  "buildCommand": "node scripts/build-holding.js",
+  "outputDirectory": "build",
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ]
