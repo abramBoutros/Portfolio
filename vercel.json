@@ -12,7 +12,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!_vercel/|robots\\.txt|sitemap\\.xml|llms\\.txt|og-image\\.png|favicon\\.ico).*)",
+      "source": "/((?!_vercel/|robots\\.txt|sitemap\\.xml|llms\\.txt|og-image\\.png|favicon\\.ico|abramboutrosindexnow2026\\.txt).*)",
       "destination": "/index.html"
     }
   ]

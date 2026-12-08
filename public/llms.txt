@@ -1,6 +1,6 @@
 # Abram Boutros
 
-> Personal site of Abram Boutros, Software Engineer. A new personal website is currently in development; direct contact is open.
+> Personal site of Abram Boutros, Software Engineer specializing in TypeScript, Node.js, React, and AI systems. Direct contact is open.
 
 - Website: https://abramboutros.com/
 - Email: abramboutros96@gmail.com
@@ -8,4 +8,4 @@
 
 ## Public Projects
 
-- [German A1 — Master Study Hub](https://a1.deutsch.abramboutros.com/): Free interactive German A1 study studio covering Kapitel 2–9 (605 nouns, 177 conjugated verbs, 31 grammar guides, audio playback, and a 4-mode practice & exam center). Full AI-readable curriculum at https://a1.deutsch.abramboutros.com/llms.txt.
+- [German A1 — Master Study Hub](https://a1.deutsch.abramboutros.com/): Free interactive German A1 study studio covering Kapitel 2–11 (724 nouns, 219 conjugated verbs, 38 grammar guides, German audio playback, and a 4-mode practice & exam center). Full AI-readable curriculum at https://a1.deutsch.abramboutros.com/llms.txt.

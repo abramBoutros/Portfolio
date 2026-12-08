@@ -12,7 +12,7 @@ fs.copyFileSync(
   path.join(outDir, "index.html")
 );
 
-for (const asset of ["favicon.ico", "robots.txt", "sitemap.xml", "llms.txt", "og-image.png"]) {
+for (const asset of ["favicon.ico", "robots.txt", "sitemap.xml", "llms.txt", "og-image.png", "abramboutrosindexnow2026.txt"]) {
   const src = path.join(root, "public", asset);
   if (fs.existsSync(src)) {
     fs.copyFileSync(src, path.join(outDir, asset));
